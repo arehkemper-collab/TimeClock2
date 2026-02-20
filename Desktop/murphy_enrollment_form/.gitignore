@@ -1,0 +1,33 @@
+# Python caches and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment files
+.env
+.env.*
+
+# SQLite and DB files
+*.sqlite3
+*.db
+/murphy_enrollment_form/enrollment.db
+
+# Editor/OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Distribution/build
+dist/
+build/
+*.egg-info/
+
+# Test cache
+.pytest_cache/
